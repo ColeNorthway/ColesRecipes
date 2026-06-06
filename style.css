@@ -1,0 +1,40 @@
+* {
+  background-color: grey;
+  text-align: center;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.title {
+  color: rgba(151, 216, 231, 0.64);
+}
+
+.description-title {
+  margin-bottom: 10px;
+  color: darkseagreen;
+}
+
+
+/*
+LIST LOGIC
+*/
+.list-box {
+  text-align: left;
+}
+
+.list-title {
+  color: rgba(231, 151, 173, 0.64);
+}
+
+.list-box .list-title {
+  text-align: left;
+}
+
+.list-box .list {
+  text-align: left;
+}
+
+.list-box .list-para {
+  text-align: left;
+  margin-left: 15px;
+  margin-top: -7px;
+}
